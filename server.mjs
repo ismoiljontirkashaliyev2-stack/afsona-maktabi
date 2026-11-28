@@ -74,7 +74,8 @@ const safeEqual = (a,b) => {
   const x=Buffer.from(String(a??'')); const y=Buffer.from(String(b??''));
   return x.length===y.length && timingSafeEqual(x,y);
 };
-const sameOrigin = (req,url) => req.headers.origin === url.origin;
+const PUBLIC_ORIGIN = process.env.PUBLIC_ORIGIN || 'https://afsona-maktabi.onrender.com';
+const sameOrigin = (req,url) => req.headers.origin === (production ? PUBLIC_ORIGIN : url.origin);
 const serve = async (req,res,file,cache='no-cache') => {
   const body=await readFile(file);
   res.writeHead(200,{'Content-Type':mime[path.extname(file).toLowerCase()]||'application/octet-stream','Cache-Control':cache});
