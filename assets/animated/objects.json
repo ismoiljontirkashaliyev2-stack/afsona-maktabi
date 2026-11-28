@@ -1,0 +1,145 @@
+{
+  "robot-card": {
+    "file": "assets/animated/robot-card.webp",
+    "x": 984,
+    "y": 152,
+    "w": 325,
+    "h": 301,
+    "left": 61.9257,
+    "top": 18.1168,
+    "width": 20.4531,
+    "height": 35.876
+  },
+  "books-card": {
+    "file": "assets/animated/books-card.webp",
+    "x": 791,
+    "y": 376,
+    "w": 328,
+    "h": 280,
+    "left": 49.7797,
+    "top": 44.8153,
+    "width": 20.6419,
+    "height": 33.3731
+  },
+  "globe-card": {
+    "file": "assets/animated/globe-card.webp",
+    "x": 1275,
+    "y": 313,
+    "w": 286,
+    "h": 296,
+    "left": 80.2391,
+    "top": 37.3063,
+    "width": 17.9987,
+    "height": 35.2801
+  },
+  "planet-main": {
+    "file": "assets/animated/planet-main.webp",
+    "x": 633,
+    "y": 90,
+    "w": 328,
+    "h": 364,
+    "left": 39.8364,
+    "top": 10.7271,
+    "width": 20.6419,
+    "height": 43.385
+  },
+  "moon-upper-right": {
+    "file": "assets/animated/moon-upper-right.webp",
+    "x": 1388,
+    "y": 180,
+    "w": 61,
+    "h": 59,
+    "left": 87.3505,
+    "top": 21.4541,
+    "width": 3.8389,
+    "height": 7.0322
+  },
+  "moon-mid-left": {
+    "file": "assets/animated/moon-mid-left.webp",
+    "x": 717,
+    "y": 491,
+    "w": 55,
+    "h": 53,
+    "left": 45.1227,
+    "top": 58.5221,
+    "width": 3.4613,
+    "height": 6.317
+  },
+  "ribbon-cyan-main": {
+    "file": "assets/animated/ribbon-cyan-main.webp",
+    "x": 448,
+    "y": 539,
+    "w": 1141,
+    "h": 165,
+    "left": 28.1938,
+    "top": 64.2431,
+    "width": 71.8062,
+    "height": 19.6663
+  },
+  "ribbon-violet-lower": {
+    "file": "assets/animated/ribbon-violet-lower.webp",
+    "x": 410,
+    "y": 603,
+    "w": 1179,
+    "h": 181,
+    "left": 25.8024,
+    "top": 71.8713,
+    "width": 74.1976,
+    "height": 21.5733
+  },
+  "ribbon-cyan-upper": {
+    "file": "assets/animated/ribbon-cyan-upper.webp",
+    "x": 843,
+    "y": 221,
+    "w": 746,
+    "h": 412,
+    "left": 53.0522,
+    "top": 26.3409,
+    "width": 46.9478,
+    "height": 49.1061
+  },
+  "ribbon-blue-upper": {
+    "file": "assets/animated/ribbon-blue-upper.webp",
+    "x": 924,
+    "y": 311,
+    "w": 665,
+    "h": 331,
+    "left": 58.1498,
+    "top": 37.0679,
+    "width": 41.8502,
+    "height": 39.4517
+  },
+  "asteroid-right-lower": {
+    "file": "assets/animated/asteroid-right-lower.webp",
+    "x": 1276,
+    "y": 718,
+    "w": 32,
+    "h": 28,
+    "left": 80.3021,
+    "top": 85.5781,
+    "width": 2.0138,
+    "height": 3.3373
+  },
+  "asteroid-mid-right": {
+    "file": "assets/animated/asteroid-mid-right.webp",
+    "x": 1448,
+    "y": 496,
+    "w": 25,
+    "h": 24,
+    "left": 91.1265,
+    "top": 59.118,
+    "width": 1.5733,
+    "height": 2.8605
+  },
+  "building-warm-glow": {
+    "file": "assets/animated/building-warm-glow.webp",
+    "x": 22,
+    "y": 626,
+    "w": 786,
+    "h": 197,
+    "left": 1.3845,
+    "top": 74.6126,
+    "width": 49.4651,
+    "height": 23.4803
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "robot-card": {
+    "box": [
+      984,
+      152,
+      325,
+      301
+    ],
+    "alpha_coverage": 0.0584
+  },
+  "books-card": {
+    "box": [
+      791,
+      376,
+      328,
+      280
+    ],
+    "alpha_coverage": 0.0527
+  },
+  "globe-card": {
+    "box": [
+      1275,
+      313,
+      286,
+      296
+    ],
+    "alpha_coverage": 0.0489
+  },
+  "planet-main": {
+    "box": [
+      633,
+      90,
+      328,
+      364
+    ],
+    "alpha_coverage": 0.0575
+  },
+  "moon-upper-right": {
+    "box": [
+      1388,
+      180,
+      61,
+      59
+    ],
+    "alpha_coverage": 0.0023
+  },
+  "moon-mid-left": {
+    "box": [
+      717,
+      491,
+      55,
+      53
+    ],
+    "alpha_coverage": 0.0019
+  },
+  "asteroid-right-lower": {
+    "box": [
+      1276,
+      718,
+      32,
+      28
+    ],
+    "alpha_coverage": 0.0006
+  },
+  "asteroid-mid-right": {
+    "box": [
+      1448,
+      496,
+      25,
+      24
+    ],
+    "alpha_coverage": 0.0004
+  },
+  "ribbon-cyan-main": {
+    "box": [
+      448,
+      539,
+      1141,
+      165
+    ],
+    "alpha_coverage": 0.0191
+  },
+  "ribbon-violet-lower": {
+    "box": [
+      410,
+      603,
+      1179,
+      181
+    ],
+    "alpha_coverage": 0.0011
+  },
+  "ribbon-cyan-upper": {
+    "box": [
+      843,
+      221,
+      746,
+      412
+    ],
+    "alpha_coverage": 0.0019
+  },
+  "ribbon-blue-upper": {
+    "box": [
+      924,
+      311,
+      665,
+      331
+    ],
+    "alpha_coverage": 0.0025
+  },
+  "building-warm-glow": {
+    "box": [
+      22,
+      626,
+      786,
+      197
+    ],
+    "alpha_coverage": 0.0082
+  }
+}

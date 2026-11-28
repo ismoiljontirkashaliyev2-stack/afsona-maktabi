@@ -1,0 +1,15 @@
+AFSONA MAKTABI — TEZ ISHGA TUSHIRISH (WINDOWS)
+
+1) ZIP faylni kompyuterda papkaga Extract/Chiqarish qiling.
+2) Node.js 20 yoki yangiroq versiyasi bo‘lmasa, nodejs.org saytidan o‘rnating.
+3) Papkada START-PREVIEW.bat faylini ikki marta bosing.
+4) Brauzerda sayt avtomatik ochiladi: http://127.0.0.1:4173/
+5) Admin panel: http://127.0.0.1:4173/admin
+6) Server ochilgan qora oynani yopmang; to‘xtatish uchun Ctrl+C bosing.
+
+Admin login: admin
+Admin paroli: server ishga tushgan qora oynada ko‘rsatiladigan, faqat shu ishga tushirishga tegishli parol.
+
+Internetga ommaviy joylash hali amalga oshirilmagan.
+
+Tekshiruv: paket ZIP testi xatosiz; lokal Node serverda bosh sahifa, /admin, /api/health va /api/content HTTP 200 qaytardi.
