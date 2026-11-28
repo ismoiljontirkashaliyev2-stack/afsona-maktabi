@@ -26,7 +26,7 @@ const mime = {
   '.js':'text/javascript; charset=utf-8','.svg':'image/svg+xml',
   '.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg',
   '.webp':'image/webp','.ico':'image/x-icon','.txt':'text/plain; charset=utf-8',
-  '.json':'application/json; charset=utf-8'
+  '.json':'application/json; charset=utf-8','.xml':'application/xml; charset=utf-8'
 };
 const defaultContent = { text:{}, links:{}, images:{} };
 await mkdir(dataDir,{recursive:true});
@@ -192,7 +192,7 @@ http.createServer(async (req,res)=>{
     const target=path.resolve(root,relative);
     if (!target.startsWith(root+path.sep)) { res.writeHead(404); return res.end('Not found'); }
     const ext=path.extname(target).toLowerCase();
-    if (!['.html','.css','.js','.svg','.png','.jpg','.jpeg','.webp','.ico','.txt'].includes(ext)) {
+    if (!['.html','.css','.js','.svg','.png','.jpg','.jpeg','.webp','.ico','.txt','.xml'].includes(ext)) {
       res.writeHead(404); return res.end('Not found');
     }
     const cache=ext==='.html'?'no-cache':'public, max-age=86400';
